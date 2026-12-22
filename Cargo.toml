@@ -1,0 +1,15 @@
+[package]
+name = "bo2bridge"
+version = "0.1.0"
+edition = "2021"
+description = "Translates Black Ops 2 (T6) network messages between PC clients and an Xbox 360 host"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "bo2bridge"
+path = "src/bin/bo2bridge.rs"
+
+[profile.release]
+debug = 1

@@ -1,0 +1,5 @@
+target/
+*.exe
+*.xex
+*.pcap*
+weights.txt
